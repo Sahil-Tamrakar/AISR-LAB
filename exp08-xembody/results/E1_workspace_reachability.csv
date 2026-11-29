@@ -1,0 +1,4 @@
+Robot,Reachable grid %,Max reach (m)
+KUKA iiwa,48.1%,0.8 m
+Franka Panda,53.6%,0.85 m
+xArm6,37.6%,0.7 m
