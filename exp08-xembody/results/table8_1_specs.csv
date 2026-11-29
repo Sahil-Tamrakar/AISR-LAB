@@ -1,0 +1,4 @@
+Robot,DOF,Reach (m),Max Speed (rel),Gripper,In-place success
+KUKA iiwa,7,0.8,1.0,2-finger,95%
+Franka Panda,7,0.85,0.95,2-finger,97%
+xArm6,6,0.7,1.2,jaw,78%

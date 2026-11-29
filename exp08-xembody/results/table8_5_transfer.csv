@@ -1,0 +1,5 @@
+Target Robot,Direct transfer (%),Task-space adapted (%)
+KUKA iiwa,95,95
+Franka Panda,60,88
+xArm6,42,76
+xArm5 (unseen),30,63
